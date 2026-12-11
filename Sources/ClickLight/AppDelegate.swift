@@ -232,16 +232,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     @objc private func keyboardShortcutEventDidArrive(_ notification: Notification) {
         guard let box = notification.object as? KeyboardShortcutEventBox else { return }
-        if shouldArmReleaseSuppression(for: box.event) {
+        let settings = settingsStore.settings
+        if settings.suppressReleaseAfterShortcut && settings.releaseSuppressionHotKey == box.event.binding {
             suppressReleaseUntil = ProcessInfo.processInfo.systemUptime + releaseSuppressionTimeout
+            return
         }
         overlayCoordinator.show(box.event)
-    }
-
-    private func shouldArmReleaseSuppression(for event: KeyboardShortcutEvent) -> Bool {
-        let settings = settingsStore.settings
-        guard settings.suppressReleaseAfterShortcut else { return false }
-        return settings.releaseSuppressionHotKey == event.binding
     }
 
     private func shouldSuppressRelease(_ event: ClickEvent) -> Bool {
