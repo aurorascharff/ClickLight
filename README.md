@@ -38,7 +38,7 @@ Prefer not to use Homebrew? Download `ClickLight.zip` from [GitHub Releases](htt
 - Separate visuals for press, release, right-click, and drag
 - Optional laser pointer mode with fading freehand strokes while dragging
 - Optional live keyboard shortcut display, including Tab and arrow navigation, pinned to the bottom of the screen by default, with pointer-following placement and sizes through XL available
-- Optional screenshot shortcut handling that hides the release highlight after `Command + Shift + 4`
+- Optional screenshot shortcut handling that hides the `Command + Shift + 4` badge and the next release highlight
 - Local daily click activity chart with a resettable seven-day history
 - Optional daily click count in the menu bar
 - Dedicated settings window with presets, sliders, optional menu sections, and a sidebar preview pad with Randomize
@@ -66,7 +66,7 @@ ClickLight includes one default global shortcut for quick toggles during demos. 
 | Not set by default | Toggle Drag |
 | Not set by default | Randomize Colors |
 | Not set by default | Toggle Live Keyboard Shortcuts |
-| `Command + Shift + 4` | Hide the next release highlight after screenshot selection |
+| `Command + Shift + 4` | Hide this shortcut’s badge and the next release highlight |
 
 All shortcuts can be changed or disabled in Settings.
 

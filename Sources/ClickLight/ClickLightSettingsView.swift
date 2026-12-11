@@ -640,12 +640,12 @@ struct ClickLightSettingsView: View {
 
             SettingsCard(title: "Screenshot Capture") {
                 VStack(spacing: 0) {
-                    ModernRow(title: "Hide Release After Shortcut",
-                              subtitle: "Skip one release highlight after the screenshot shortcut.") {
+                    ModernRow(title: "Hide Screenshot Badge and Release",
+                              subtitle: "Hide the screenshot shortcut badge and skip the next release highlight.") {
                         Toggle("", isOn: binding(\.suppressReleaseAfterShortcut))
                             .toggleStyle(.switch)
                             .labelsHidden()
-                            .accessibilityLabel("Hide Release After Shortcut")
+                            .accessibilityLabel("Hide Screenshot Badge and Release")
                     }
 
                     Divider().padding(.vertical, 4)
