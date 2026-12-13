@@ -1,6 +1,6 @@
 cask "clicklight" do
-  version "0.17.0"
-  sha256 "21f5b653b8a47af8e564782274361919302f4601c36736809c63be5352edb037"
+  version "0.17.1"
+  sha256 "269ef8ff756ca5a03f386a87df204aa00ee41bd9a7d6599ae1d24b20eb41ac45"
 
   url "https://github.com/aurorascharff/ClickLight/releases/download/v#{version}/ClickLight.zip"
   name "ClickLight"
