@@ -3,14 +3,14 @@
   <channel>
     <title>ClickLight</title>
     <item>
-      <title>Version 0.17.0</title>
-      <sparkle:version>0.17.0</sparkle:version>
-      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
-      <pubDate>Mon, 05 Oct 2026 14:27:52 +0000</pubDate>
-      <enclosure url="https://github.com/aurorascharff/ClickLight/releases/download/v0.17.0/ClickLight.zip"
+      <title>Version 0.17.1</title>
+      <sparkle:version>0.17.1</sparkle:version>
+      <sparkle:shortVersionString>0.17.1</sparkle:shortVersionString>
+      <pubDate>Sun, 13 Dec 2026 19:49:40 +0000</pubDate>
+      <enclosure url="https://github.com/aurorascharff/ClickLight/releases/download/v0.17.1/ClickLight.zip"
                  type="application/octet-stream"
-                 length="3837771"
-                 sparkle:edSignature="P+r5rIocUGQUbNpdMREeMcTnxWKVESU5kPGOEA5MRi+hi1j05+mI422jF/gl1x26TRcJm/ysGLmjCLwOXMZ1CA=="/>
+                 length="3837828"
+                 sparkle:edSignature="1yz5FLkifcZvpj18pAWjB+1iKSSREs1bG4FSHzWjANdHOj9rx9nHw8GOoGLM8PovYtlylIvNlnB86tW5BvqeCw=="/>
     </item>
   </channel>
 </rss>
